@@ -1,0 +1,151 @@
+Student_ID,Event_Name,Department,Rating,Feedback_Comment
+1,Workshop,BCA,3,Average experience
+2,Workshop,ECE,5,Great experience and speakers
+3,Cultural Fest,EEE,1,Poor organization
+4,Workshop,ECE,5,Very useful and engaging session
+5,Tech Fest,ECE,1,Bad experience
+6,Cultural Fest,BCA,3,Satisfactory event
+7,Cultural Fest,BCA,5,Enjoyed the event thoroughly
+8,Cultural Fest,ME,2,Not useful
+9,Workshop,ECE,4,"Excellent event, learned a lot"
+10,Tech Fest,EEE,5,"Excellent event, learned a lot"
+11,Workshop,EEE,4,Great experience and speakers
+12,Seminar,ME,2,Too long and boring
+13,Hackathon,CSE,3,Good but could be better
+14,Cultural Fest,MBA,1,Bad experience
+15,Hackathon,MBA,3,Good but could be better
+16,Seminar,BCA,5,Very informative and well organized
+17,Workshop,MBA,5,Great experience and speakers
+18,Seminar,BCA,2,Bad experience
+19,Hackathon,EEE,5,Great experience and speakers
+20,Tech Fest,ECE,4,Great experience and speakers
+21,Workshop,EEE,5,"Excellent event, learned a lot"
+22,Tech Fest,ECE,2,Poor organization
+23,Tech Fest,CSE,4,Enjoyed the event thoroughly
+24,Seminar,CSE,2,Poor organization
+25,Seminar,CSE,5,Very informative and well organized
+26,Workshop,MBA,2,Poor organization
+27,Seminar,CSE,4,Enjoyed the event thoroughly
+28,Tech Fest,BCA,2,Expected more from this event
+29,Tech Fest,MBA,2,Not useful
+30,Cultural Fest,ECE,4,Great experience and speakers
+31,Workshop,MBA,4,"Excellent event, learned a lot"
+32,Tech Fest,BCA,3,It was okay
+33,Tech Fest,MBA,4,Very useful and engaging session
+34,Hackathon,ECE,2,Expected more from this event
+35,Tech Fest,BCA,2,Bad experience
+36,Hackathon,MBA,2,Too long and boring
+37,Hackathon,MBA,5,Very informative and well organized
+38,Seminar,MBA,2,Bad experience
+39,Seminar,BCA,3,It was okay
+40,Seminar,MBA,3,Good but could be better
+41,Cultural Fest,MBA,1,Poor organization
+42,Cultural Fest,EEE,4,Very informative and well organized
+43,Hackathon,ME,2,Expected more from this event
+44,Cultural Fest,BCA,4,"Excellent event, learned a lot"
+45,Workshop,CSE,4,Great experience and speakers
+46,Workshop,ME,2,Not useful
+47,Workshop,BCA,1,Poor organization
+48,Cultural Fest,CSE,3,Nothing special
+49,Tech Fest,ECE,4,Very informative and well organized
+50,Cultural Fest,ECE,1,Poor organization
+51,Seminar,EEE,3,Good but could be better
+52,Tech Fest,BCA,5,Very informative and well organized
+53,Hackathon,ECE,4,Very useful and engaging session
+54,Workshop,MBA,2,Poor organization
+55,Seminar,MBA,4,Great experience and speakers
+56,Tech Fest,ME,2,Poor organization
+57,Hackathon,EEE,1,Bad experience
+58,Seminar,CSE,3,Satisfactory event
+59,Hackathon,BCA,4,Great experience and speakers
+60,Hackathon,BCA,4,Very useful and engaging session
+61,Tech Fest,ME,3,Good but could be better
+62,Workshop,CSE,2,Poor organization
+63,Hackathon,MBA,2,Expected more from this event
+64,Tech Fest,BCA,2,Bad experience
+65,Tech Fest,ECE,3,Satisfactory event
+66,Hackathon,CSE,4,"Excellent event, learned a lot"
+67,Tech Fest,ME,3,Good but could be better
+68,Tech Fest,EEE,1,Bad experience
+69,Hackathon,EEE,3,It was okay
+70,Workshop,ECE,3,It was okay
+71,Tech Fest,BCA,2,Bad experience
+72,Cultural Fest,ECE,5,Very informative and well organized
+73,Tech Fest,CSE,1,Expected more from this event
+74,Hackathon,CSE,3,Good but could be better
+75,Tech Fest,BCA,3,Nothing special
+76,Seminar,MBA,3,Satisfactory event
+77,Cultural Fest,ECE,3,Satisfactory event
+78,Tech Fest,ME,3,Nothing special
+79,Cultural Fest,CSE,2,Not useful
+80,Hackathon,BCA,5,Very informative and well organized
+81,Workshop,ECE,1,Expected more from this event
+82,Seminar,CSE,2,Expected more from this event
+83,Tech Fest,ECE,1,Not useful
+84,Seminar,ME,4,Enjoyed the event thoroughly
+85,Workshop,BCA,5,Very informative and well organized
+86,Seminar,EEE,3,It was okay
+87,Workshop,ECE,2,Expected more from this event
+88,Workshop,ME,2,Expected more from this event
+89,Hackathon,MBA,2,Poor organization
+90,Tech Fest,ECE,2,Poor organization
+91,Tech Fest,ME,4,Very useful and engaging session
+92,Workshop,ME,2,Not useful
+93,Cultural Fest,BCA,4,Great experience and speakers
+94,Workshop,BCA,2,Not useful
+95,Workshop,BCA,3,Average experience
+96,Cultural Fest,MBA,2,Poor organization
+97,Hackathon,ME,3,Good but could be better
+98,Seminar,MBA,5,Very useful and engaging session
+99,Hackathon,MBA,1,Expected more from this event
+100,Tech Fest,ME,2,Expected more from this event
+101,Workshop,BCA,1,Not useful
+102,Tech Fest,ECE,5,Enjoyed the event thoroughly
+103,Cultural Fest,ME,2,Not useful
+104,Hackathon,ME,5,Very useful and engaging session
+105,Tech Fest,ME,2,Expected more from this event
+106,Workshop,MBA,3,Satisfactory event
+107,Tech Fest,ME,5,Enjoyed the event thoroughly
+108,Workshop,EEE,5,"Excellent event, learned a lot"
+109,Tech Fest,EEE,3,Good but could be better
+110,Cultural Fest,BCA,2,Expected more from this event
+111,Cultural Fest,ME,2,Poor organization
+112,Tech Fest,ECE,4,Very informative and well organized
+113,Workshop,MBA,1,Poor organization
+114,Hackathon,ECE,4,Enjoyed the event thoroughly
+115,Tech Fest,ECE,2,Bad experience
+116,Hackathon,BCA,5,Very useful and engaging session
+117,Tech Fest,BCA,4,Very useful and engaging session
+118,Hackathon,BCA,5,Very informative and well organized
+119,Cultural Fest,BCA,4,Great experience and speakers
+120,Cultural Fest,ME,1,Not useful
+121,Hackathon,ME,2,Bad experience
+122,Workshop,EEE,5,Very informative and well organized
+123,Workshop,MBA,5,Great experience and speakers
+124,Cultural Fest,ECE,3,Nothing special
+125,Hackathon,BCA,2,Bad experience
+126,Tech Fest,EEE,2,Expected more from this event
+127,Cultural Fest,CSE,4,"Excellent event, learned a lot"
+128,Cultural Fest,EEE,1,Not useful
+129,Cultural Fest,CSE,2,Poor organization
+130,Hackathon,MBA,3,Nothing special
+131,Seminar,CSE,3,Nothing special
+132,Workshop,ME,3,Average experience
+133,Workshop,EEE,3,Nothing special
+134,Seminar,ECE,1,Not useful
+135,Tech Fest,BCA,3,Average experience
+136,Tech Fest,ECE,2,Poor organization
+137,Cultural Fest,ECE,5,"Excellent event, learned a lot"
+138,Tech Fest,EEE,2,Not useful
+139,Hackathon,ME,5,"Excellent event, learned a lot"
+140,Seminar,MBA,5,"Excellent event, learned a lot"
+141,Hackathon,ECE,3,Good but could be better
+142,Seminar,CSE,2,Poor organization
+143,Cultural Fest,ECE,4,Enjoyed the event thoroughly
+144,Workshop,MBA,5,Very useful and engaging session
+145,Hackathon,ECE,2,Expected more from this event
+146,Workshop,CSE,2,Poor organization
+147,Workshop,CSE,3,Average experience
+148,Tech Fest,MBA,3,It was okay
+149,Cultural Fest,ME,4,Very useful and engaging session
+150,Cultural Fest,MBA,5,"Excellent event, learned a lot"
